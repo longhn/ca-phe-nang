@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thực đơn và giá | Cà phê Nắng</title>
+  <meta name="description" content="Thực đơn Cà phê Nắng: cà phê sữa 25.000đ, trà đào 35.000đ, ca cao, sinh tố, bánh. Có bảng giá theo cỡ.">
+  <link rel="icon" href="anh/bieu-tuong.svg" type="image/svg+xml">
+  <meta property="og:title" content="Thực đơn và giá | Cà phê Nắng">
+  <meta property="og:description" content="Thực đơn Cà phê Nắng: cà phê sữa 25.000đ, trà đào 35.000đ, ca cao, sinh tố, bánh. Có bảng giá theo cỡ.">
+  <meta property="og:image" content="https://longhn.github.io/ca-phe-nang/anh/chia-se.jpg">
+  <meta property="og:url" content="https://longhn.github.io/ca-phe-nang/thuc-don.html">
+  <link rel="canonical" href="https://longhn.github.io/ca-phe-nang/thuc-don.html">
+  <link rel="apple-touch-icon" href="anh/bieu-tuong-180.png">
+  <link rel="preload" href="phong/BeVietnamPro-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="phong/Lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/chinh.js"></script>
+</head>
+<body>
+  <a class="bo-qua" href="#noi-dung">Bỏ qua menu</a>
+
+  <header class="dau-trang">
+    <div class="dau-trang__trong">
+      <a class="dau-trang__ten" href="index.html">Cà phê Nắng</a>
+      <nav aria-label="Menu chính">
+        <button class="nut-menu" type="button" popovertarget="menu">Menu</button>
+        <ul class="menu" id="menu" popover>
+          <li><a class="menu__muc" href="index.html">Trang chủ</a></li>
+          <li><a class="menu__muc" href="thuc-don.html" aria-current="page">Thực đơn</a></li>
+          <li><a class="menu__muc" href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a class="nut nut--chinh" href="dat-ban.html">Đặt bàn</a></li>
+          <li><button type="button" class="nut-nen" aria-pressed="false">Nền tối</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung" class="khung-trang">
+    <h1>Thực đơn</h1>
+
+    <noscript><p class="hop">Trình duyệt đang tắt JavaScript nên chưa lọc món được. Bảng giá vẫn ở cuối trang.</p></noscript>
+
+    <search class="bo-loc">
+      <label class="form__nhan" for="tim">Tìm món</label>
+      <input class="form__o" type="search" id="tim" placeholder="Ví dụ: tra dao" autocomplete="off">
+      <div class="chon-so" role="group" aria-label="Loại món">
+        <button type="button" class="loc" data-loai="tat-ca" aria-pressed="true">Tất cả</button>
+        <button type="button" class="loc" data-loai="do-uong" aria-pressed="false">Đồ uống</button>
+        <button type="button" class="loc" data-loai="banh" aria-pressed="false">Bánh</button>
+      </div>
+      <p id="so-mon" role="status"></p>
+    </search>
+
+    <h2 class="an-chu">Các món</h2>
+    <div class="hai-phan">
+      <ul class="luoi-mon" id="danh-sach" aria-label="Các món"></ul>
+      <aside class="hop da-chon" aria-labelledby="da-chon-td">
+        <h2 id="da-chon-td">Món đã chọn</h2>
+        <ul id="mon-da-chon"></ul>
+        <p class="tong">Tổng: <output id="tong">0đ</output></p>
+        <a class="nut nut--chinh" href="dat-ban.html">Đặt bàn</a>
+      </aside>
+    </div>
+
+    <template id="mau-mon">
+      <li class="mon">
+        <img class="mon__anh" src="" alt="" width="200" height="160" loading="lazy">
+        <div class="mon__chu">
+          <h3 class="mon__ten"></h3>
+          <p class="mon__gia"></p>
+          <button type="button" class="nut nut--phu nut-them">Thêm</button>
+        </div>
+        <p class="huy-hieu" hidden></p>
+      </li>
+    </template>
+
+    <section aria-labelledby="gia-co">
+      <h2 id="gia-co">Giá theo cỡ</h2>
+      <div class="khung-bang" tabindex="0" role="region" aria-label="Giá theo cỡ">
+      <table class="bang">
+        <caption>Giá đồ uống theo cỡ ly, đơn vị: đồng</caption>
+        <thead>
+          <tr>
+            <th scope="col">Món</th>
+            <th scope="col">Cỡ vừa</th>
+            <th scope="col">Cỡ lớn</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Cà phê sữa</th>
+            <td>25.000</td>
+            <td>32.000</td>
+          </tr>
+          <tr>
+            <th scope="row">Trà đào</th>
+            <td>35.000</td>
+            <td>42.000</td>
+          </tr>
+          <tr>
+            <th scope="row">Ca cao</th>
+            <td>30.000</td>
+            <td>37.000</td>
+          </tr>
+          <tr>
+            <th scope="row">Sinh tố bơ</th>
+            <td colspan="2">40.000, chỉ có một cỡ</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="chan-trang">
+    <div class="chan-trang__trong">
+      <address>
+        25 đường Hoa Nắng, TP. Hồ Chí Minh<br>
+        Điện thoại: 0912&nbsp;345&nbsp;678 (số minh họa)<br>
+        Email: <a href="mailto:chao@caphenang.example">chao@caphenang.example</a>
+      </address>
+      <p><a href="quyen-rieng-tu.html">Quyền riêng tư</a></p>
+      <p><small>© 2026 Cà phê Nắng. Mở cửa 7:00–22:00 mỗi ngày. Website mẫu cho môn Thiết kế Web, quán không có thật.</small></p>
+    </div>
+  </footer>
+</body>
+</html>

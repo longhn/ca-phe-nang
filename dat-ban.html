@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đặt bàn | Cà phê Nắng</title>
+  <meta name="description" content="Đặt bàn học nhóm ở Cà phê Nắng trong một phút. Không cần tạo tài khoản, quán giữ bàn 15 phút.">
+  <link rel="icon" href="anh/bieu-tuong.svg" type="image/svg+xml">
+  <meta property="og:title" content="Đặt bàn | Cà phê Nắng">
+  <meta property="og:description" content="Đặt bàn học nhóm ở Cà phê Nắng trong một phút. Không cần tạo tài khoản, quán giữ bàn 15 phút.">
+  <meta property="og:image" content="https://longhn.github.io/ca-phe-nang/anh/chia-se.jpg">
+  <meta property="og:url" content="https://longhn.github.io/ca-phe-nang/dat-ban.html">
+  <link rel="canonical" href="https://longhn.github.io/ca-phe-nang/dat-ban.html">
+  <link rel="apple-touch-icon" href="anh/bieu-tuong-180.png">
+  <link rel="preload" href="phong/BeVietnamPro-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="phong/Lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/chinh.js"></script>
+</head>
+<body>
+  <a class="bo-qua" href="#noi-dung">Bỏ qua menu</a>
+
+  <header class="dau-trang">
+    <div class="dau-trang__trong">
+      <a class="dau-trang__ten" href="index.html">Cà phê Nắng</a>
+      <nav aria-label="Menu chính">
+        <button class="nut-menu" type="button" popovertarget="menu">Menu</button>
+        <ul class="menu" id="menu" popover>
+          <li><a class="menu__muc" href="index.html">Trang chủ</a></li>
+          <li><a class="menu__muc" href="thuc-don.html">Thực đơn</a></li>
+          <li><a class="menu__muc" href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a class="nut nut--chinh" href="dat-ban.html" aria-current="page">Đặt bàn</a></li>
+          <li><button type="button" class="nut-nen" aria-pressed="false">Nền tối</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung" class="khung-trang">
+    <h1>Đặt bàn</h1>
+    <p>Quán mở 7:00–22:00. Không cần tạo tài khoản.</p>
+
+    <form action="da-dat-ban.html" method="post" class="form">
+      <fieldset>
+        <legend>Bạn đi mấy người?</legend>
+        <div class="chon-so">
+          <label><input type="radio" name="so-nguoi" value="1" required> 1</label>
+          <label><input type="radio" name="so-nguoi" value="2"> 2</label>
+          <label><input type="radio" name="so-nguoi" value="3"> 3</label>
+          <label><input type="radio" name="so-nguoi" value="4" checked> 4</label>
+          <label><input type="radio" name="so-nguoi" value="5"> 5</label>
+          <label><input type="radio" name="so-nguoi" value="6+"> 6+</label>
+        </div>
+      </fieldset>
+
+      <p>
+        <label class="form__nhan" for="ngay">Ngày</label>
+        <input class="form__o" type="date" id="ngay" name="ngay" required>
+      </p>
+      <p>
+        <label class="form__nhan" for="gio">Giờ tới</label>
+        <input class="form__o" type="time" id="gio" name="gio" min="07:00" max="21:00" step="1800" value="19:00" required>
+      </p>
+      <p>
+        <label class="form__nhan" for="ten">Tên của bạn</label>
+        <input class="form__o" type="text" id="ten" name="ten" autocomplete="name" required>
+      </p>
+      <p>
+        <label class="form__nhan" for="sdt">Số điện thoại</label>
+        <span id="goi-y-sdt" class="form__goi-y">Để quán nhắn tin xác nhận</span>
+        <input class="form__o" type="tel" id="sdt" name="sdt" autocomplete="tel" required
+               pattern="0([ .]?[0-9]){9}" title="10 số, bắt đầu bằng 0"
+               aria-describedby="goi-y-sdt">
+      </p>
+      <p>
+        <label class="form__nhan" for="loi-nhan">Lời nhắn (không bắt buộc)</label>
+        <textarea class="form__o" id="loi-nhan" name="loi-nhan" rows="3" maxlength="200"></textarea>
+      </p>
+      <p>
+        <label><input type="checkbox" name="nhan-tin" value="co"> Gửi tôi tin khuyến mãi (không bắt buộc)</label>
+      </p>
+      <p id="mon-kem" class="hop" hidden></p>
+      <button type="submit" class="nut nut--chinh">Đặt bàn cho tôi</button>
+      <p><small>Quán dùng tên và số điện thoại chỉ để giữ bàn, xóa sau 30 ngày. <a href="quyen-rieng-tu.html">Quyền riêng tư</a></small></p>
+    </form>
+  </main>
+
+  <footer class="chan-trang">
+    <div class="chan-trang__trong">
+      <address>
+        25 đường Hoa Nắng, TP. Hồ Chí Minh<br>
+        Điện thoại: 0912&nbsp;345&nbsp;678 (số minh họa)<br>
+        Email: <a href="mailto:chao@caphenang.example">chao@caphenang.example</a>
+      </address>
+      <p><a href="quyen-rieng-tu.html">Quyền riêng tư</a></p>
+      <p><small>© 2026 Cà phê Nắng. Mở cửa 7:00–22:00 mỗi ngày. Website mẫu cho môn Thiết kế Web, quán không có thật.</small></p>
+    </div>
+  </footer>
+</body>
+</html>

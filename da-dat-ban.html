@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đã đặt bàn | Cà phê Nắng</title>
+  <meta name="description" content="Xác nhận đặt bàn ở Cà phê Nắng.">
+  <link rel="icon" href="anh/bieu-tuong.svg" type="image/svg+xml">
+  <meta property="og:title" content="Đã đặt bàn | Cà phê Nắng">
+  <meta property="og:description" content="Xác nhận đặt bàn ở Cà phê Nắng.">
+  <meta property="og:image" content="https://longhn.github.io/ca-phe-nang/anh/chia-se.jpg">
+  <meta property="og:url" content="https://longhn.github.io/ca-phe-nang/da-dat-ban.html">
+  <link rel="canonical" href="https://longhn.github.io/ca-phe-nang/da-dat-ban.html">
+  <link rel="apple-touch-icon" href="anh/bieu-tuong-180.png">
+  <link rel="preload" href="phong/BeVietnamPro-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="phong/Lora.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/chinh.js"></script>
+</head>
+<body>
+  <a class="bo-qua" href="#noi-dung">Bỏ qua menu</a>
+
+  <header class="dau-trang">
+    <div class="dau-trang__trong">
+      <a class="dau-trang__ten" href="index.html">Cà phê Nắng</a>
+      <nav aria-label="Menu chính">
+        <button class="nut-menu" type="button" popovertarget="menu">Menu</button>
+        <ul class="menu" id="menu" popover>
+          <li><a class="menu__muc" href="index.html">Trang chủ</a></li>
+          <li><a class="menu__muc" href="thuc-don.html">Thực đơn</a></li>
+          <li><a class="menu__muc" href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a class="nut nut--chinh" href="dat-ban.html" aria-current="page">Đặt bàn</a></li>
+          <li><button type="button" class="nut-nen" aria-pressed="false">Nền tối</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung" class="khung-trang">
+    <h1>Đã đặt bàn</h1>
+    <p class="mo-dau__gio">Quán giữ bàn cho bạn 15 phút. Hẹn gặp bạn ở quán!</p>
+    <p class="hang-nut">
+      <a class="nut nut--chinh" href="gioi-thieu.html#duong-den">Xem đường, gửi xe</a>
+      <button type="button" class="nut nut--phu" commandfor="hop-huy" command="show-modal">Hủy đặt bàn</button>
+    </p>
+
+    <dialog id="hop-huy" aria-labelledby="hop-huy-ten" closedby="any">
+      <h2 id="hop-huy-ten">Hủy đặt bàn?</h2>
+      <p>Bàn sẽ nhường cho khách khác.</p>
+      <form method="dialog">
+        <button type="submit" value="giu" class="nut nut--chinh" autofocus>Giữ bàn</button>
+        <button type="submit" value="huy" class="nut nut--phu">Hủy đặt bàn</button>
+      </form>
+    </dialog>
+  </main>
+
+  <footer class="chan-trang">
+    <div class="chan-trang__trong">
+      <address>
+        25 đường Hoa Nắng, TP. Hồ Chí Minh<br>
+        Điện thoại: 0912&nbsp;345&nbsp;678 (số minh họa)<br>
+        Email: <a href="mailto:chao@caphenang.example">chao@caphenang.example</a>
+      </address>
+      <p><a href="quyen-rieng-tu.html">Quyền riêng tư</a></p>
+      <p><small>© 2026 Cà phê Nắng. Mở cửa 7:00–22:00 mỗi ngày. Website mẫu cho môn Thiết kế Web, quán không có thật.</small></p>
+    </div>
+  </footer>
+</body>
+</html>
