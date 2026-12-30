@@ -1,0 +1,15 @@
+name: Kiểm tra HTML
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  html:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npx --yes html-validate@11.30.0 --config kiem-tra.json "*.html"
