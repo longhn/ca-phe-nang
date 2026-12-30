@@ -1,0 +1,10 @@
+{
+  "extends": ["html-validate:recommended"],
+  "elements": ["html5"],
+  "rules": {
+    "unique-landmark": "off",
+    "prefer-native-element": "off",
+    "empty-heading": "off",
+    "attribute-allowed-values": "off"
+  }
+}
