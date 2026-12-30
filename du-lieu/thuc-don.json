@@ -1,0 +1,8 @@
+[
+  {"ma": "ca-phe-sua", "ten": "Cà phê sữa", "gia": 25000, "loai": "do-uong", "moTa": "Cà phê phin với sữa đặc, uống đá", "anh": "ca-phe-sua.svg", "moTaAnh": "Ly cà phê sữa đá, hai lớp nâu và trắng sữa", "banChay": false, "conHang": true},
+  {"ma": "tra-dao", "ten": "Trà đào", "gia": 35000, "loai": "do-uong", "moTa": "Trà đen, đào ngâm, sả", "anh": "tra-dao.svg", "moTaAnh": "Ly trà đào màu cam, có hai miếng đào", "banChay": true, "conHang": true},
+  {"ma": "sinh-to-bo", "ten": "Sinh tố bơ", "gia": 40000, "loai": "do-uong", "moTa": "Bơ sáp xay với sữa", "anh": "sinh-to-bo.svg", "moTaAnh": "Ly sinh tố bơ xanh nhạt, có lớp kem phía trên", "banChay": false, "conHang": false},
+  {"ma": "ca-cao", "ten": "Ca cao", "gia": 30000, "loai": "do-uong", "moTa": "Ca cao nóng, ít đường", "anh": "ca-cao.svg", "moTaAnh": "Tách ca cao nóng màu nâu đậm", "banChay": false, "conHang": true},
+  {"ma": "banh-mi-bo", "ten": "Bánh mì bơ", "gia": 20000, "loai": "banh", "moTa": "Bánh mì nướng giòn, phết bơ", "anh": "banh-mi-bo.svg", "moTaAnh": "Ổ bánh mì nướng vàng, phết bơ", "banChay": false, "conHang": true},
+  {"ma": "banh-flan", "ten": "Bánh flan", "gia": 18000, "loai": "banh", "moTa": "Trứng sữa, nước đường", "anh": "banh-flan.svg", "moTaAnh": "Bánh flan vàng, rưới nước đường nâu", "banChay": false, "conHang": true}
+]
